@@ -5,7 +5,7 @@ const SITE = {
   email: '[email to confirm]',   // TODO
   phone: '[phone to confirm]',   // TODO
   instagram: '#',                // TODO
-  address: ['11 The Drive', 'Camps Bay, Cape Town, 8005']
+  address: ['22 Central Drive', 'Camps Bay, Cape Town, 8005']
 };
 
 const PAGES = [
