@@ -1,7 +1,7 @@
 // Shared header, footer and scroll reveal for every page.
 // EDIT HERE: booking link, contact details and Instagram are set once for the whole site.
 const SITE = {
-  bookUrl: '#book',              // TODO: Airbnb listing link (or one per studio on the accommodation page)
+  bookUrl: 'accommodation.html', // general Book Now goes to the flats; each flat has its own Booking.com link in accommodation.html
   email: '[email to confirm]',   // TODO
   phone: '[phone to confirm]',   // TODO
   instagram: '#',                // TODO
@@ -45,7 +45,7 @@ if (footer) {
     <ul class="nav">${PAGES.map(([h, t]) => `<li><a href="${h}">${t.replace(' Us', '')}</a></li>`).join('')}</ul>
     <hr>
     <div class="col"><h3>Contact</h3><a href="mailto:${SITE.email}">${SITE.email}</a><br>${SITE.phone}</div>
-    <div class="col"><h3>Book Now</h3><a class="btn" href="${SITE.bookUrl}">Via Airbnb</a><br>
+    <div class="col"><h3>Book Now</h3><a class="btn" href="${SITE.bookUrl}">Via Booking.com</a><br>
       <a class="ig" href="${SITE.instagram}" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="#fff"/></svg></a></div>
     <div class="col"><h3>Address</h3>${SITE.address.join('<br>')}</div>
     <div class="legal"><a href="#">Privacy Policy</a><br><a href="#">Guest Disclaimer</a><br>Copyright © ${new Date().getFullYear()} Ashanté | Camps Bay
