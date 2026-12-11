@@ -21,12 +21,12 @@
     <div class="contact-grid">
       <div class="reveal">
         <h2>Get in touch</h2>
-        <p style="margin-bottom:34px">Questions about the studios, your dates or getting here? Send us a note and we will reply as soon as we can.</p>
-        <div class="block"><h3>Contact</h3><span data-site="email"></span><br><span data-site="phone"></span></div>
+        <p style="margin-bottom:34px">Questions about the studios, your dates or getting here? Send us a note and we will reply as soon as we can. The form opens an email with your details filled in.</p>
+        <div class="block"><h3>Contact</h3><a class="btn" href="#" data-mail>Contact Us</a></div>
         <div class="block"><h3>Address</h3>22 Central Drive<br>Camps Bay, Cape Town, 8005</div>
         <div class="block"><h3>Book Now</h3><a class="btn" href="https://www.booking.com/hotel/za/ashante-shanti-garden-studio-amp-patio.html" target="_blank" rel="noopener">Book Shanti</a> <a class="btn" href="https://www.booking.com/hotel/za/ashante-prana-garden-studio-amp-sauna.html" target="_blank" rel="noopener">Book Prana</a></div>
       </div>
-      <form class="reveal" onsubmit="event.preventDefault();this.innerHTML='<h3>Thank you.</h3><p>We will be in touch soon.</p>'">
+      <form class="reveal" data-mailform="Ashanté Camps Bay enquiry">
         <div class="row">
           <label class="field"><input type="text" placeholder="Full Name*" required></label>
           <label class="field"><input type="email" placeholder="Email*" required></label>
@@ -46,6 +46,5 @@
 
 <footer data-footer></footer>
 <script src="main.js"></script>
-<script>document.querySelectorAll('[data-site]').forEach(e=>e.textContent=SITE[e.dataset.site]);</script>
 </body>
 </html>
